@@ -14,7 +14,7 @@ Single-object recordings of the row-scanned 7 × 7 strain-sensor array (three ob
 
 
 - Journal reference and article DOI: xxx
-- Archived snapshot of this repository: Zenodo, https://doi.org/10.5281/zenodo.xxxx
+- Archived snapshot of this repository: Zenodo, https://doi.org/10.5281/zenodo.23430207
 
 
 ## Repository Contents
