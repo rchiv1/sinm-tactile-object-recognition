@@ -39,6 +39,15 @@ k       1–10 (trial number)
 row     1–7 (addressed row of the array)
 ```
 
+```
+sample,ch1,ch2,ch3,ch4,ch5,ch6,ch7
+0,1401,1392,1351,1304,1329,1279,1245
+1,1398,1392,1358,1297,1325,1282,1246
+...
+```
+
+`sample` is the frame index within the trial (not used by the code); `ch1`–`ch7` are the seven column channels of the addressed row in ADC counts as streamed by the BLE acquisition system. The seven row files of a trial have the same number of frames. The array was read out at 40 ms per row, so one 7 × 7 frame is completed every 280 ms (3.57 frames per second). Trials are 847–883 frames long (about 4 min); the notebook resamples every trial to 860 frames by linear interpolation along the frame axis before any further processing. Each recording starts before contact and comprises the ready, pressing and released phases. One object was mounted on the crosshead of a motorized test stand and pressed onto its designated quadrant; readout used the diode-multiplexed row addressing described in the Experimental Section of the manuscript.
+
 ## Running the code
 
 **Google Colab (as in the reported run).** Copy the files of `data/trials/` into `MyDrive/obj_recognition_data/`, open `obj_recognition_code.ipynb` in Colab, select a GPU runtime (T4) and run all cells. Results are written to `MyDrive/obj_recognition_results/`.
