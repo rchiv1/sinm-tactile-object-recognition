@@ -1,0 +1,17 @@
+﻿# file: figure4e/cm_top-right_counts.csv
+# generated: 2026-10-17 00:29:45
+# seed: 42
+# folds: 5
+# epochs: 150
+# n_synth: 18/6/6
+# weight_range: [0.7,1.3]
+# source: test predictions pooled over 5 folds
+# position: top-right
+# n_samples: 1080
+# rows: true class
+# cols: predicted class
+true,battery,brush,nail,empty
+battery,172,4,2,2
+brush,2,169,0,9
+nail,1,2,177,0
+empty,2,4,1,533

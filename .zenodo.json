@@ -1,0 +1,39 @@
+{
+  "title": "Data and code for: Vertically Integrated Silicon Nanomembrane Tactile Sensor Arrays Enabled by Laser-Induced Graphene Vias (dual-object recognition experiment)",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "language": "eng",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "silicon nanomembrane",
+    "tactile sensor array",
+    "strain sensor",
+    "laser-induced graphene",
+    "flexible electronics",
+    "deep learning",
+    "object recognition",
+    "Bluetooth Low Energy"
+  ],
+  "creators": [
+    {"name": "Lee, Se Gi", "affiliation": "Sungkyunkwan University"},
+    {"name": "Ji, Soobeen", "affiliation": "Sungkyunkwan University"},
+    {"name": "Lim, Jaejun", "affiliation": "Sungkyunkwan University"},
+    {"name": "Kim, Bogeun", "affiliation": "Sungkyunkwan University"},
+    {"name": "Joo, Janghoon", "affiliation": "Sungkyunkwan University"},
+    {"name": "Lee, Hee Kyu", "affiliation": "Sungkyunkwan University"},
+    {"name": "Park, Sang Uk", "affiliation": "Sungkyunkwan University"},
+    {"name": "Lee, Byeong Woon", "affiliation": "Sungkyunkwan University"},
+    {"name": "Kim, Wooseok", "affiliation": "Sungkyunkwan University"},
+    {"name": "Kim, Doyoung", "affiliation": "Sungkyunkwan University"},
+    {"name": "Park, Sung-Jin", "affiliation": "Sungkyunkwan University"},
+    {"name": "Yu, Ki Jun", "affiliation": "Yonsei University"},
+    {"name": "Kim, Jong Uk", "affiliation": "Sungkyunkwan University"},
+    {"name": "Yoo, Jae-Young", "affiliation": "Sungkyunkwan University"},
+    {"name": "Won, Sang Min", "affiliation": "Sungkyunkwan University"}
+  ],
+  "description": "<p>Data and code for the dual-object recognition experiment of the manuscript <em>Vertically Integrated Silicon Nanomembrane Tactile Sensor Arrays Enabled by Laser-Induced Graphene Vias</em>.</p><p><strong>Contents.</strong> <code>data/trials/</code>: 840 CSV files, the single-object recordings of the row-scanned 7 &times; 7 Si-NM strain-sensor array (three objects &times; four quadrants &times; ten press&ndash;hold&ndash;release trials, seven row files per trial, 40 ms per row, ADC counts). <code>obj_recognition_code.ipynb</code>: the complete pipeline (resampling to 860 frames, trial-level five-fold split, dual-object synthesis by weighted superposition, baseline removal and low-pass filtering, percentile normalisation, 2D CNN &rarr; BiLSTM-with-attention model with four quadrant heads, training and evaluation, figure source data). <code>results/</code>: outputs of the reported run &mdash; every number quoted in the manuscript (<code>paper_numbers.json</code>), the pooled test predictions of all 1,080 test samples, the trained weights of the five folds, the synthesis recipes that regenerate every synthetic sample, the exact software environment and the source data of Figures 4b, 4d, 4e, S8 and S9.</p><p><strong>Licenses.</strong> Data and results: CC BY 4.0. Code: MIT (see <code>LICENSE</code>).</p><p>Development version: <a href=\"https://github.com/rchiv1/sinm-tactile-object-recognition\">github.com/rchiv1/sinm-tactile-object-recognition</a>.</p>",
+  "related_identifiers": [
+    {"identifier": "https://github.com/rchiv1/sinm-tactile-object-recognition", "relation": "isSupplementTo", "scheme": "url"}
+  ]
+}

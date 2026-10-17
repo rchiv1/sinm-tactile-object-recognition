@@ -1,0 +1,67 @@
+cff-version: 1.2.0
+message: "If you use these data or this code, please cite the manuscript and this repository."
+type: dataset
+title: "Data and code for: Vertically Integrated Silicon Nanomembrane Tactile Sensor Arrays Enabled by Laser-Induced Graphene Vias (dual-object recognition experiment)"
+version: 1.0.0
+date-released: "2026-10-17"
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/rchiv1/sinm-tactile-object-recognition"
+doi: "10.5281/zenodo.XXXXXXX"
+keywords:
+  - silicon nanomembrane
+  - tactile sensor array
+  - strain sensor
+  - laser-induced graphene
+  - flexible electronics
+  - deep learning
+  - object recognition
+  - Bluetooth Low Energy
+authors:
+  - family-names: Lee
+    given-names: Se Gi
+    affiliation: "Department of Electrical and Computer Engineering, Sungkyunkwan University, Suwon, Republic of Korea"
+  - family-names: Ji
+    given-names: Soobeen
+    affiliation: "Department of AI Systems Engineering, Sungkyunkwan University, Suwon, Republic of Korea"
+  - family-names: Lim
+    given-names: Jaejun
+    affiliation: "Department of Semiconductor Convergence Engineering, Sungkyunkwan University, Suwon, Republic of Korea"
+  - family-names: Kim
+    given-names: Bogeun
+    affiliation: "Department of Electrical and Computer Engineering, Sungkyunkwan University, Suwon, Republic of Korea"
+  - family-names: Joo
+    given-names: Janghoon
+    affiliation: "Department of Electrical and Computer Engineering, Sungkyunkwan University, Suwon, Republic of Korea"
+  - family-names: Lee
+    given-names: Hee Kyu
+    affiliation: "Department of Electrical and Computer Engineering, Sungkyunkwan University, Suwon, Republic of Korea"
+  - family-names: Park
+    given-names: Sang Uk
+    affiliation: "Department of Electrical and Computer Engineering, Sungkyunkwan University, Suwon, Republic of Korea"
+  - family-names: Lee
+    given-names: Byeong Woon
+    affiliation: "Department of Electrical and Computer Engineering, Sungkyunkwan University, Suwon, Republic of Korea"
+  - family-names: Kim
+    given-names: Wooseok
+    affiliation: "Department of Electrical and Computer Engineering, Sungkyunkwan University, Suwon, Republic of Korea"
+  - family-names: Kim
+    given-names: Doyoung
+    affiliation: "Department of Electrical and Computer Engineering, Sungkyunkwan University, Suwon, Republic of Korea"
+  - family-names: Park
+    given-names: Sung-Jin
+    affiliation: "Department of Semiconductor Convergence Engineering, Sungkyunkwan University, Suwon, Republic of Korea"
+  - family-names: Yu
+    given-names: Ki Jun
+    affiliation: "Department of Electrical and Electronic Engineering, Yonsei University, Seoul, Republic of Korea"
+  - family-names: Kim
+    given-names: Jong Uk
+    affiliation: "Department of Chemical Engineering, Sungkyunkwan University, Suwon, Republic of Korea"
+  - family-names: Yoo
+    given-names: Jae-Young
+    affiliation: "Department of Semiconductor Convergence Engineering, Sungkyunkwan University, Suwon, Republic of Korea"
+  - family-names: Won
+    given-names: Sang Min
+    affiliation: "Department of Electrical and Computer Engineering, Sungkyunkwan University, Suwon, Republic of Korea"
+abstract: "Single-object recordings of a row-scanned 7 x 7 silicon-nanomembrane strain-sensor array (three objects x four quadrants x ten trials, 840 CSV files), the notebook that constructs dual-object samples by weighted superposition and trains and evaluates a 2D CNN - BiLSTM-with-attention recognition model by five-fold cross-validation, the trained weights of the five folds, the pooled test predictions and figure source data of the reported run."
